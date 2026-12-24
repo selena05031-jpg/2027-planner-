@@ -1,0 +1,7 @@
+.DS_Store
+.env*
+*.p8
+*.p12
+*.key
+*.pem
+Secrets*
